@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "DBConnectionTest",
+      "request": "launch",
+      "mainClass": "com.fashionstore.util.DBConnectionTest",
+      "projectName": "FashionStore"
+    },
+    {
+      "name": "Attach to Tomcat Debug",
+      "type": "java",
+      "request": "attach",
+      "hostName": "localhost",
+      "port": 8000,
+      "preLaunchTask": "Deploy to Tomcat Debug"
+    }
+  ]
+}

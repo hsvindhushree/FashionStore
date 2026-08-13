@@ -1,0 +1,45 @@
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #0f172a;
+    color: white;
+}
+
+.logo a {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+/* SEARCH */
+.search-bar input {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    width: 250px;
+}
+
+.search-bar button {
+    padding: 8px 12px;
+    margin-left: 5px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* LINKS */
+.nav-links a {
+    margin-left: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #00e5ff;
+}

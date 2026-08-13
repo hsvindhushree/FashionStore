@@ -1,0 +1,36 @@
+--- PRODUCTS ---
+ID: 1 | Name: 'Men T-Shirt'
+  - Variant: 49 | Size: L
+  - Variant: 48 | Size: M
+  - Variant: 47 | Size: S
+  - Variant: 50 | Size: XL
+ID: 2 | Name: 'Men Jeans'
+  - Variant: 51 | Size: 30
+  - Variant: 52 | Size: 32
+  - Variant: 53 | Size: 34
+  - Variant: 54 | Size: 36
+ID: 3 | Name: 'Women Dress'
+  - Variant: 57 | Size: L
+  - Variant: 56 | Size: M
+  - Variant: 55 | Size: S
+ID: 4 | Name: 'Women Kurti'
+  - Variant: 60 | Size: L
+  - Variant: 59 | Size: M
+  - Variant: 58 | Size: S
+  - Variant: 61 | Size: XL
+ID: 5 | Name: 'Kids Shirt'
+  - Variant: 64 | Size: M
+  - Variant: 63 | Size: S
+  - Variant: 62 | Size: XS
+ID: 6 | Name: 'Running Shoes'
+  - Variant: 70 | Size: 10
+  - Variant: 71 | Size: 11
+  - Variant: 66 | Size: 6
+  - Variant: 67 | Size: 7
+  - Variant: 68 | Size: 8
+  - Variant: 69 | Size: 9
+ID: 7 | Name: 'Leather Belt'
+  - Variant: 74 | Size: L
+  - Variant: 73 | Size: M
+  - Variant: 72 | Size: S
+  - Variant: 75 | Size: XL
